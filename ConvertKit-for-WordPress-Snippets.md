@@ -11,6 +11,7 @@ The default timeout for ConvertKit.com API calls from within the plugin is 10 se
   *
   * @param array  $parsed_args An array of HTTP request arguments.
   * @param string $url         The request URL.
+  * @return array
   */
 function convertkit_bump_request_timeout_limit( $parsed_args, $url ) {
     if ( empty( $url ) ) {
