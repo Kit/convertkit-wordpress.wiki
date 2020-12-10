@@ -1,4 +1,4 @@
-### Snippet: Increase HTTP Request Timeout for ConvertKit.com API Calls
+### Snippet: Bump Request Timeout Limit
 ---
 The default timeout for ConvertKit.com API calls from within the plugin is 10 seconds. You can add the snippet below to your site to change that timeout limit to something higher, which can be helpful for customers who have many, many forms or landing pages.
 ```php
