@@ -1,5 +1,3 @@
-# ConvertKit for WordPress API Calls
-
 ## Admin User Actions
 
 **Clicking "Refresh Forms" in Admin Settings Page**
